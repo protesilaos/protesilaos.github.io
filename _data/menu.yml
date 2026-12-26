@@ -8,5 +8,7 @@
   url: "/publications/"
 - name: Feeds (RSS)
   url: "/feeds/"
+- name: ChatPROT AI
+  url: "/codelog/2026-12-26-chatprot-ai-introduction/"
 - name: 🔷 Donations
   url: "/donations/"
